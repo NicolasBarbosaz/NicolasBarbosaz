@@ -1,6 +1,6 @@
 # Nícolas César
 
-Estudante concluinte de **Análise e Desenvolvimento de Sistemas **, direcionado para **Desenvolvimento Full stack **, construção de **APIs REST** e bancos de dados relacionais. Atualmente finalizo o backend do **Energy Manager** (aplicação para controle e previsão de demanda elétrica) e evoluo de forma prática no ecossistema **Java e Spring Boot**, buscando minha primeira oportunidade profissional na área de tecnologia.
+Estudante concluinte de **Análise e Desenvolvimento de Sistemas**, direcionado para **Desenvolvimento Full stack**, construção de **APIs REST** e bancos de dados relacionais. Atualmente finalizo o backend do **Energy Manager** (aplicação para controle e previsão de demanda elétrica) e evoluo de forma prática no ecossistema **Java e Spring Boot**, buscando minha primeira oportunidade profissional na área de tecnologia.
 
 ## ❖ Conexões
 
